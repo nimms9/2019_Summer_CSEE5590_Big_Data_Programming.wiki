@@ -11,6 +11,7 @@ Steps to follow:
 3. Right click on the project folder--->click on package-->name the package (ex-com.code.odd).
 4. Again right click on the project folder---> click on class--> Write your code in the class file for Mapper, Reducer, Runner or you can write them in different class files under same package.
 5. After completing the code, you need to right click on the project folder and add external libraries as shown below.
+
 ![External Libraries](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_ICP2/Documentation/eclipse_external_libs.JPG)
 
 6.You can find these libraries in /usr/lib/hadoop and /usr/lib/hadoop-0.20-mapreduce ,below are the screenshots.
