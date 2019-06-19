@@ -128,7 +128,7 @@ d) Using regular expression to identify a given input.
 
 ![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_ICP5/Documentation/Bonus_query_results_to_table/output_success_query_results_to_table.JPG)
 
-2. Checking the table wordcount as shown below.
+---> Checking the table wordcount as shown below.
 
 ![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_ICP5/Documentation/Bonus_query_results_to_table/checking_table_wordcount.JPG)
 
