@@ -11,7 +11,7 @@ This is the wiki report for Lab-1.
 
 ### Approaches to the given questions:
 
-Q1. For Finding facebook common friends. 
+### Q1. For Finding facebook common friends. 
 
 As the description is given clearly in the question here is the mapreduce diagram for finding facebook common freinds.
 
@@ -47,7 +47,7 @@ Output txt file view,
 
 ![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/1/output_hue_view.JPG)
 
-Q2. The usecase program counting and getting the maximum for each symbols.
+### Q2. The usecase program counting and getting the maximum for each symbols.
 
 For this question we used multiple documents as input where each input file consists of specific symbols with specific value and also we set a combiner class and at the last reducer phase we get the maximum value for each symbol.
 
@@ -75,7 +75,7 @@ So, we did this one too in eclipse,
 
 ![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/2/output_hue_view.JPG)
 
-Q3. For the hive query question we used the zomato restarant data and we cleaned the data like removing unwanted columns and the columns like address and locality are cleaned so that csv file is correctly uploaded to the hive.
+### Q3. For the hive query question we used the zomato restarant data and we cleaned the data like removing unwanted columns and the columns like address and locality are cleaned so that csv file is correctly uploaded to the hive.
 
 1. Here we used a complex data type for cuisines the ARRAY<STRING> as shown in the screenshot below with create and load data.
 
@@ -149,8 +149,80 @@ Average length of the restaurant name for country code="30"
 
 ![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/3/hive_query_10.JPG)
 
-### Q4. 
+### Q4. For the solr also we used the same data i.e zomato
 
+For this question we created a instance directory and collection. We edited the schema.xml with the fields according to the zomato data. Below are the screenshots for editing the schema file and creating instance directory,collection commands.
 
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/4/solrctl_instancedir.JPG)
 
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/4/solrctl_schema_edit.JPG)
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/4/solrctl_upload_configs_create_collection.JPG)
+
+---> Finally, we copy the data and paste the data in the document section as shown below,
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/4/solrctl_submit_document.JPG)
+
+Running the queries on the data using the document,
+
+Query-1:
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/4/solrctl_query_1.JPG)
+
+Query-2:
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/4/solrctl_query_2.JPG)
+
+Query-3:
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/4/solrctl_query_3.JPG)
+
+Query-4:
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/4/solrctl_query_4.JPG)
+
+Query-5:
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/4/solrctl_query_5.JPG)
+
+### Nested Queries from here on zomato data
+
+Query-6:
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/4/solrctl_query_6.JPG)
+
+Query-7:
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/4/solrctl_query_7.JPG)
+
+Query-8:
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/4/solrctl_query_8.JPG)
+
+Query-9:
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/4/solrctl_query_9.JPG)
+
+Query-10:
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/4/solrctl_query_10.JPG)
+
+The zomato data are included in the source code directory named with respective question_numbers.
+ 
+## References:
+1. ![](http://stevekrenzel.com/finding-friends-with-mapreduce)
+
+2. ![](https://acadgild.com/blog/hive-complex-data-types-with-examples)
+
+3. ![](https://acadgild.com/blog/hive-beginners-guide)
+
+4. ![](https://lucidworks.com/2009/03/31/nested-queries-in-solr/)
+
+5. ![](https://medium.com/@pablocastelnovo/nesting-documents-in-apache-solr-12ef44ea2901)
+
+### Contributions:
+
+Sudheer Nimmagadda: Resolved mapper code for finding facebook friends, Reducer and combiner part for usecase counting and getting maximum value,cleaning zomato data for both solr and hive, resolved complex data types for for hive query question and 5 queries like builtin functions, pattern matching with complex data types, solr nested queries and editing the schema file. (55 %)
+
+Prakash Ravella: Resolved reducer code and Driver code for finding facebook friends, Mapper and Driver code for usecase counting and getting maximum value, Average rating/ Top n subquery/ Word Count /Average length queries for hive question, solr queries with specific conditions and sorting and also creating instance directory and collection. (45%)
 
