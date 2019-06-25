@@ -210,15 +210,15 @@ Query-10:
 The zomato data are included in the source code directory named with respective question_numbers.
  
 ## References:
-1. ![](http://stevekrenzel.com/finding-friends-with-mapreduce)
+1. [mapreduce_finding_friends](http://stevekrenzel.com/finding-friends-with-mapreduce)
 
-2. ![](https://acadgild.com/blog/hive-complex-data-types-with-examples)
+2. [hive_complex_data_types](https://acadgild.com/blog/hive-complex-data-types-with-examples)
 
-3. ![](https://acadgild.com/blog/hive-beginners-guide)
+3. [hive_guide](https://acadgild.com/blog/hive-beginners-guide)
 
-4. ![](https://lucidworks.com/2009/03/31/nested-queries-in-solr/)
+4. [nested_solr_queries](https://lucidworks.com/2009/03/31/nested-queries-in-solr/)
 
-5. ![](https://medium.com/@pablocastelnovo/nesting-documents-in-apache-solr-12ef44ea2901)
+5. [nesting_documents_solr](https://medium.com/@pablocastelnovo/nesting-documents-in-apache-solr-12ef44ea2901)
 
 ### Contributions:
 
