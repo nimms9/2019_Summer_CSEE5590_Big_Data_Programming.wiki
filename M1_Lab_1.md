@@ -12,3 +12,145 @@ This is the wiki report for Lab-1.
 ### Approaches to the given questions:
 
 Q1. For Finding facebook common friends. 
+
+As the description is given clearly in the question here is the mapreduce diagram for finding facebook common freinds.
+
+![mapreduce_diagram](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/1/mapreduce_diagram.JPG)
+
+The source code and input/output screenshots are as follows,
+
+1. we used eclipse IDE and the code for the mutual friends is in below screenshot,
+
+![Eclipse_IDE](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/1/eclipse_code_libraries.JPG)
+
+2. As we did in second icp session we need to export jar file so that we can execute commands as shown below,
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/1/hadoop_create_directory_for_input.JPG)
+
+![Creating_directory_uploading_input_file](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/1/hadoop_fs_put_jar_commands.JPG)
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/1/hadoop_jar_command_output.JPG)
+
+The above screenshot are for creating a directory in hdfs for input and uploading the input file to the input directory and running the hadoop jar command to execute the mapreduce program.
+
+3. So, after executing the mapreduce program we can view the output using HUE the screenshots as follows,
+
+Input/Output Directories,
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/1/Hue_input_output_dirs.JPG)
+
+Input txt file view,
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/1/input_hue_view.JPG)
+
+Output txt file view,
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/1/output_hue_view.JPG)
+
+Q2. The usecase program counting and getting the maximum for each symbols.
+
+For this question we used multiple documents as input where each input file consists of specific symbols with specific value and also we set a combiner class and at the last reducer phase we get the maximum value for each symbol.
+
+So, we did this one too in eclipse,
+
+1. The eclipse IDE with code and libraries as in the screenshot below,
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/2/eclipse_code_libraries.JPG)
+
+2. Hadoop commands for making a directory and uploading the input files and running the mapreduce program are shown in the screenshot below,
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/2/hadoop_fs_mkdir_put_jar_commands.JPG)
+
+3. The terminal output after running the mapreduce program we get the combine input records and combine output records along with reduce input/output records as well as the shuffling records. These are shown in the screenshot below.
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/2/terminal_output_combine_records.JPG)
+
+4. The input files here are shown below,
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/2/input1_hue_view.JPG)
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/2/input2_hue_view.JPG)
+
+5. The output file is shown below,
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/2/output_hue_view.JPG)
+
+Q3. For the hive query question we used the zomato restarant data and we cleaned the data like removing unwanted columns and the columns like address and locality are cleaned so that csv file is correctly uploaded to the hive.
+
+1. Here we used a complex data type for cuisines the ARRAY<STRING> as shown in the screenshot below with create and load data.
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/3/hive_create_table.JPG)
+
+2. Below we performed queries using builtin functions and pattern recognition , wordcount etc.
+
+Query-1:
+
+Used Builtin function concat,
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/3/hive_query_1.JPG)
+
+Query-2:
+
+Used Builtin function count,
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/3/hive_query_2.JPG)
+
+Query-3:
+
+Used Pattern Matching,
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/3/hive_query_3.JPG)
+
+Query-4:
+
+Sub Query- Top n from every group(rating_text="Very Good" and rating_text="Good"),
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/3/hive_query_4_1.JPG)
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/3/hive_query_4_2.JPG)
+
+Query-5:
+
+Used Builtin functions for complex data types,
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/3/hive_query_5.JPG)
+
+Query-6:
+
+Condition used for the complex data type,
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/3/hive_query_6.JPG)
+
+Query-7:
+
+used Word Count
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/3/hive_query_7.JPG) 
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/3/hive_query_7_1.JPG)
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/3/hive_query_7_2.JPG)
+
+Query-8:
+
+CASE Builtin function
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/3/hive_query_8.JPG)
+
+Query-9:
+
+Country code="1" average rating
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/3/hive_query_9.JPG)
+
+Query-10:
+
+Average length of the restaurant name for country code="30"
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M1_Lab1/Documentation/3/hive_query_10.JPG)
+
+### Q4. 
+
+
+
+
