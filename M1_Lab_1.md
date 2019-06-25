@@ -222,7 +222,7 @@ The zomato data are included in the source code directory named with respective 
 
 ### Contributions:
 
-Sudheer Nimmagadda: Resolved mapper code for finding facebook friends, Reducer and combiner part for usecase counting and getting maximum value,cleaning zomato data for both solr and hive, resolved complex data types for for hive query question and 5 queries like builtin functions, pattern matching with complex data types, solr nested queries and editing the schema file. (53 %)
+Sudheer Nimmagadda: Resolved mapper code for finding facebook friends, Reducer and combiner part for usecase counting and getting maximum value,cleaning zomato data for both solr and hive, resolved complex data types for for hive query question and 5 queries like builtin functions, pattern matching with complex data types, solr nested queries and editing the schema file, github repository and report preparation (53 %)
 
 Prakash Ravella: Resolved reducer code and Driver code for finding facebook friends, Mapper and Driver code for usecase counting and getting maximum value, Average rating/ Top n subquery/ Word Count /Average length queries for hive question, solr queries with specific conditions and sorting and also creating instance directory and collection. (47 %)
 
