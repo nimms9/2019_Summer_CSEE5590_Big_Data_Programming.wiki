@@ -13,7 +13,7 @@ This is the wiki page for ICP-1 in module-2.
 
 ### ICP Description and screenshots:
 
-Q1. Spark program on word count with two transformations and two actions.
+### Q1. Spark program on word count with two transformations and two actions.
 
 ----> Program:
 
@@ -37,7 +37,7 @@ Here we used transformations map,flatmap,reducebykey and in actions we used coun
 
 ![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_ICP1/Documentation/1/output.JPG)
 
-Q2. Secondary Sorting:
+### Q2. Secondary Sorting:
 
 -----> Code:
 
@@ -71,7 +71,7 @@ Here we split the input by "," and used the map, after then we used groupbykey, 
 
 ![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_ICP1/Documentation/2/val_y_output.JPG)
 
-Bonus:
+### Bonus:
 
 ----> Code and Output:
 
