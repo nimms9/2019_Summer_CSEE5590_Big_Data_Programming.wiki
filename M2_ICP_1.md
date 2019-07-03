@@ -65,7 +65,7 @@ Here we split the input by "," and used the map, after then we used groupbykey, 
 
 ![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_ICP1/Documentation/2/terminal_exit_code_0.JPG)
 
------> Output file:
+-----> Output files:
 
 ![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_ICP1/Documentation/2/val_x_output.JPG)
 
