@@ -75,7 +75,7 @@ Bonus:
 
 ----> Code and Output:
 
-![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/tree/master/M2_ICP1/Documentation/Bonus)
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_ICP1/Documentation/Bonus/code_project_structure_output.JPG)
 
 Here we used collection and hash maps for the frequency count of characters.
 
