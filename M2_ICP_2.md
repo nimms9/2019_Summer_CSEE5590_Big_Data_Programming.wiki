@@ -53,6 +53,6 @@ Output for BFS and DFS:
 
 ![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_ICP2/Documentation/BFS_DFS/Output_BFS_DFS.JPG)
 
-The first two lines in the output are for BFS, where first line indicates the starting node is "1" as given in program and the second line in output indicates the starting node is "2" as given in program.
+The first two lines in the output are for BFS, where first line indicates the starting node is "1" as given in code and the second line in output indicates the starting node is "2" as given in code.
 
-The third line in the output indicates the DFS where "3" is the starting node.
+The third line in the output indicates the DFS where "3" is the starting node as given in code.
