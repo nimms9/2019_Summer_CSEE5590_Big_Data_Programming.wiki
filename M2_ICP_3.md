@@ -26,7 +26,9 @@ Below is the Output folder screenshot for the file.
 
 Below is the code screenshot for checking duplicate records in the dataset.
 
-![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_ICP3/Documentation/4_3.JPG)
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_ICP3/Documentation/4_3_1.JPG)
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_ICP3/Documentation/4_3_2.JPG)
 
 Output:
 
@@ -38,7 +40,7 @@ Below is the output screenshot where there are no duplicate records in the datas
 
 Below is the code screenshot for union operation and order the output by country name alphabetically.
 
-![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_ICP3/Documentation/4_3.JPG)
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_ICP3/Documentation/4_3_1.JPG)
 
 Output:
 
