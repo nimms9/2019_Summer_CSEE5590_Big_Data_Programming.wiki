@@ -6,7 +6,7 @@ This is the wiki page for Module-2 ICP-4.
 
 ### Team ID: 5
 
-**Q1** Spark Streaming using log file generator.
+**Q1.** Spark Streaming using log file generator.
 
 Below is the code screenshot for generating log files and doing the word count on each log file.
 
