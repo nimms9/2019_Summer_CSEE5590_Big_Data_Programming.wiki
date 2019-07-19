@@ -79,3 +79,7 @@ Below is the code screenshot with comments "Bonus 2: BFS".
 Output:
 
 ![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_ICP6/Documentation/Bonus/Bonus_2_output.JPG)
+
+Below is the screenshot to execute the application using "spark-submit".
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_ICP6/Documentation/command_execute_and_output.JPG)
