@@ -54,9 +54,28 @@ Output:
 
 ![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_ICP6/Documentation/part1/part_1_5_1_output.JPG)
 
+Parquet file viewer as shown in the previous ICP.
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_ICP6/Documentation/part1/part-1_5_2_output.JPG)
+
 **Bonus:**
 
 Q1. Apply Label Propagation Algorithm.
 
 Below is the code screenshot with comments "Bonus 1: LPA".
 
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_ICP6/Documentation/Code_2.JPG)
+
+Output:
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_ICP6/Documentation/Bonus/Bonus_1_output.JPG)
+
+Q2. Apply BFS algorithm
+
+Below is the code screenshot with comments "Bonus 2: BFS".
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_ICP6/Documentation/Code_2.JPG)
+
+Output:
+
+![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_ICP6/Documentation/Bonus/Bonus_2_output.JPG)
