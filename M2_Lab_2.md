@@ -126,7 +126,7 @@ Query-10: World cups won by distinct countries.
 
 ![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_Lab2/Documentation/2/Part_a_b/q10_output.JPG)
 
-c) Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results.\
+c) Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results.
 
 Query-1:
 
