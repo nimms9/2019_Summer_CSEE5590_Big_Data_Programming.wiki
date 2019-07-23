@@ -217,6 +217,7 @@ Output:
 ![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_Lab2/Documentation/3/output_4.JPG)
 
 **Q4.** Spark Graphx Task on Nashville meetup dataset.
+
 a)
 
 Below code written in pyspark where member-edges and member-meta data is taken from kaggle repository.
@@ -254,6 +255,7 @@ Output:
 ![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/blob/master/M2_Lab2/Documentation/4/using_scala_group_data/output_4.JPG)
 
 b) State importance of using graphx on the chosen dataset.
+
 For member-data in pyspark,
 
 In real time page rank is used to rank web sites. It is a way of evaluating the importance of website pages. For the data set we used, we first made a vertex for each member. So in network graph each member is a node. Then we create the edge b/w two vertices and allot a weight as a relationship. With this result ready, the page rank is determined to which destination and source, it is the most popular and significant (path,node) in the network graph.
